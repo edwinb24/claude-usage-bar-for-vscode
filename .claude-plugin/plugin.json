@@ -1,0 +1,12 @@
+{
+  "name": "usage-bar-for-vscode",
+  "displayName": "Usage Bar for VS Code",
+  "version": "0.1.0",
+  "description": "One short line above the prompt with your 5-hour usage, its time to reset, and your weekly usage, in the Claude Code panel in VS Code",
+  "author": { "name": "Edwin", "url": "https://github.com/edwinb24" },
+  "homepage": "https://github.com/edwinb24/claude-usage-bar-for-vscode",
+  "repository": "https://github.com/edwinb24/claude-usage-bar-for-vscode",
+  "license": "MIT",
+  "keywords": ["usage", "rate-limits", "vscode", "mod"],
+  "types": "./types/index.d.ts"
+}
