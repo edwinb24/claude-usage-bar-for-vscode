@@ -1,0 +1,15 @@
+{
+  "name": "edwinb24",
+  "owner": {
+    "name": "Edwin",
+    "url": "https://github.com/edwinb24"
+  },
+  "plugins": [
+    {
+      "name": "usage-bar-for-vscode",
+      "source": "./",
+      "description": "One short line above the prompt with your 5-hour and weekly usage"
+    }
+  ],
+  "description": "Claude Code plugins by Edwin"
+}
